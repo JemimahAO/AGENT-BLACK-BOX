@@ -8,8 +8,6 @@ AgentBlackbox is an AI-agent governance, observability, and audit platform. It w
 
 AgentBlackbox is not an AI agent builder. It is the monitoring, audit, replay, and governance layer for autonomous AI systems.
 
-# Demo: agent-black-box-ten.vercel.app
-
 ---
 
 ## Track
